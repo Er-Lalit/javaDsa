@@ -10,6 +10,7 @@
 | [0054-spiral-matrix](https://github.com/Er-Lalit/javaDsa/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Er-Lalit/javaDsa/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/Er-Lalit/javaDsa/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/Er-Lalit/javaDsa/tree/master/0128-longest-consecutive-sequence) |
 | [0140-word-break-ii](https://github.com/Er-Lalit/javaDsa/tree/master/0140-word-break-ii) |
 | [0169-majority-element](https://github.com/Er-Lalit/javaDsa/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Er-Lalit/javaDsa/tree/master/0198-house-robber) |
@@ -224,6 +225,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Er-Lalit/javaDsa/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/Er-Lalit/javaDsa/tree/master/0138-copy-list-with-random-pointer) |
 | [0140-word-break-ii](https://github.com/Er-Lalit/javaDsa/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/Er-Lalit/javaDsa/tree/master/0141-linked-list-cycle) |
@@ -471,6 +473,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Er-Lalit/javaDsa/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/Er-Lalit/javaDsa/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Er-Lalit/javaDsa/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/Er-Lalit/javaDsa/tree/master/0990-satisfiability-of-equality-equations) |

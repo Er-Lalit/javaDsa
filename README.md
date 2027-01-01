@@ -283,6 +283,7 @@
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Er-Lalit/javaDsa/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Er-Lalit/javaDsa/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/Er-Lalit/javaDsa/tree/master/2596-check-knight-tour-configuration) |
+| [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/Er-Lalit/javaDsa/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -302,6 +303,7 @@
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Er-Lalit/javaDsa/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Er-Lalit/javaDsa/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/Er-Lalit/javaDsa/tree/master/2596-check-knight-tour-configuration) |
+| [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/Er-Lalit/javaDsa/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 ## Simulation
 |  |
 | ------- |
@@ -451,6 +453,7 @@
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Er-Lalit/javaDsa/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Er-Lalit/javaDsa/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Er-Lalit/javaDsa/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
+| [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/Er-Lalit/javaDsa/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -499,6 +502,7 @@
 | [1584-min-cost-to-connect-all-points](https://github.com/Er-Lalit/javaDsa/tree/master/1584-min-cost-to-connect-all-points) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Er-Lalit/javaDsa/tree/master/2097-valid-arrangement-of-pairs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Er-Lalit/javaDsa/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/Er-Lalit/javaDsa/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 ## String Matching
 |  |
 | ------- |
